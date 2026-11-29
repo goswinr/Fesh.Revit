@@ -2,7 +2,7 @@
 ![Logo](https://raw.githubusercontent.com/goswinr/Fesh.Revit/main/Media/logo128.png)
 
 # Fesh.Revit
-[![Build](https://github.com/goswinr/Fesh.Revit/actions/workflows/build.yml/badge.svg?event=push)](https://github.com/goswinr/Fesh.Revit/actions/workflows/build.yml)
+[![Build](https://github.com/goswinr/Fesh.Revit/actions/workflows/build.yml/badge.svg)](https://github.com/goswinr/Fesh.Revit/actions/workflows/build.yml)
 <!-- [![Check NuGet](https://github.com/goswinr/Fesh.Revit/actions/workflows/outdatedNuget.yml/badge.svg)](https://github.com/goswinr/Fesh.Revit/actions/workflows/outdatedNuget.yml) -->
 
 ![code size](https://img.shields.io/github/languages/code-size/goswinr/Fesh.Revit.svg)
