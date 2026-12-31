@@ -7,6 +7,10 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 
 ## [Unreleased]
 
+## [0.39.0] - 2026-12-31
+### Changed
+- Update to [Fesh 0.39.0](https://github.com/goswinr/Fesh/blob/main/CHANGELOG.md#0390). The status bar shows if F# Interactive is compiling or running the code, and changes in the Settings.txt file are applied while Fesh is running. It also fixes the highlighting of `(*)` and of nested block comments.
+
 ## [0.38.0] - 2026-11-22
 ### Changed
 - Update to [Fesh 0.38.0](https://github.com/goswinr/Fesh/blob/main/CHANGELOG.md#0380). It adds the standalone apps for .NET 10 and .NET 8, and update channels named after what they follow.
@@ -167,7 +171,9 @@ and this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0
 ## [0.14.0] - 2024-11-04
 ### Changed
 - First public release
-[Unreleased]: https://github.com/goswinr/Fesh.Revit/compare/0.37.0...HEAD
+[Unreleased]: https://github.com/goswinr/Fesh.Revit/compare/0.39.0...HEAD
+[0.39.0]: https://github.com/goswinr/Fesh.Revit/compare/0.38.0...0.39.0
+[0.38.0]: https://github.com/goswinr/Fesh.Revit/compare/0.37.0...0.38.0
 [0.37.0]: https://github.com/goswinr/Fesh.Revit/compare/0.36.0...0.37.0
 [0.36.0]: https://github.com/goswinr/Fesh.Revit/compare/0.35.1...0.36.0
 [0.35.1]: https://github.com/goswinr/Fesh.Revit/compare/0.35.0...0.35.1
